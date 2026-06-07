@@ -13,7 +13,11 @@ public:
     }
 
     void podajWiek() {
+        if (wiek < 0) {
+            cout << "Blad: Wiek nie moze byc ujemny!" << endl;
+        } else {
         cout << "Mam " << wiek << " lat." << endl;
+        }
     }
 };
 
