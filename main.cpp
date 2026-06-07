@@ -20,7 +20,7 @@ public:
 int main() {
     Zwierzak mojPies;
     mojPies.imie = "Burek";
-    mojPies.wiek = 3;
+    mojPies.wiek = -5;
     
     mojPies.dajGlos();
     mojPies.podajWiek();
