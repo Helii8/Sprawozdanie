@@ -8,6 +8,7 @@ public:
     string imie;
     int wiek;
 
+    
     void dajGlos() {
         cout << imie << " mowi: Hau hau!" << endl;
     }
